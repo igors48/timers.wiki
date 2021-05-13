@@ -1,6 +1,4 @@
 
-# start with PlatformIO
-
 +NewProject
 
 set name
