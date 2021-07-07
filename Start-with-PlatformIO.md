@@ -25,3 +25,5 @@ lib_deps =
 upload_speed = 2000000
 upload_port=/dev/ttyUSB5
 monitor_speed = 115200
+
+!!! Only one project directory should be open. If you see workspace in PlatformIO some commands are not working. IDKW 
