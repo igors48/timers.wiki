@@ -11,4 +11,4 @@ in feature branch
 [ ] delete local feature branch
 [ ] delete remote feature branch
 
-
+[ ] close the related issue
