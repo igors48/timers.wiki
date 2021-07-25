@@ -1,3 +1,4 @@
+Task parameters and related mutex  
 ### header file 
 parameters struct  
 task function definition
