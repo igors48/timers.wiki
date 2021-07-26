@@ -1,6 +1,7 @@
 Task parameters, related mutex, task function and task function parameters  
 Init function in main  
-Add to task list      
+Add to task list   
+Logger     
 ### header file 
 parameters struct  
 task function definition
