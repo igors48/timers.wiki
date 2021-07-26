@@ -1,4 +1,4 @@
-Task parameters, related mutex, task function and task function parameters
+Task parameters, related mutex, task function and task function parameters  
 Init function in main  
 Add to task list      
 ### header file 
