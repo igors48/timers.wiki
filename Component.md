@@ -4,9 +4,10 @@ Maintains the state.
 
 struct  
 * box   
-* onTouch (async) 
 * stateMutex
 * state (can be NULL)
-* render(watchState, componentState, tftApi) 
+* `onTouch(mutex, state)` (async) 
+* `render(watchState, componentState, tftApi)` 
 
-render function receives defensive copies of watchState, componentState    
+Render function receives defensive copies of watchState, componentState.    
+In case of a defensive copy of the component's state could not be created - the render function skipped. 
