@@ -17,4 +17,5 @@ declares the struct `<ApiName>Api` with all available API functions
 declares all the needed data structs  
 declares default factory function for the API  
 ### source file  
+name is equals to API name  
 ### test mock  
