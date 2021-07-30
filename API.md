@@ -10,7 +10,7 @@ Each subsystem of the watch should be used by their API
 
 ### header file  
 name is equals to API name  
-no watch or freertos specific here. we should be able to use it in the native env 
+no watch or freertos specific here. we should be able to use it in the native env   
 declares the struct with all available API functions
 ### source file  
 ### test mock  
