@@ -15,5 +15,6 @@ standard C types only
 declares all the needed typedefs for API functions  
 declares the struct `<ApiName>Api` with all available API functions  
 declares all the needed data structs  
+declares default factory function for the API  
 ### source file  
 ### test mock  
