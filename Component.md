@@ -3,4 +3,5 @@ Maintains the state.
 
 struct  
 * box   
-* onTouch    
+* onTouch  
+* render    
