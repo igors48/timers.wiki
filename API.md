@@ -11,6 +11,7 @@ Each subsystem of the watch should be used by their API
 ### header file  
 name is equals to API name  
 no watch or freertos specific here. we should be able to use it in the native env   
+standard C types only
 declares the struct `<ApiName>Api` with all available API functions  
 declares all the needed data structs  
 ### source file  
