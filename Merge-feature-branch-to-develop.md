@@ -7,8 +7,8 @@ in feature branch
 [ ] sync local develop with origin  
 [ ] merge feature branch to develop  
 [ ] sync local develop with origin  
-[ ] verify that commits appear in develop origin
-[ ] delete local feature branch
-[ ] delete remote feature branch
+[ ] verify that commits appear in develop origin  
+[ ] delete local feature branch  
+[ ] delete remote feature branch  
 
 [ ] close the related issue
