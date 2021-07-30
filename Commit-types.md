@@ -1,6 +1,6 @@
 ### Alarm commit 
 Marked by `alarm commit` in the message  
-No guaranties commit. Could contain errors, etc 
+No guarantees commit. Could contain errors, etc 
 ### Verified commit  
 Marked by `verified commit` in the message   
 Can be used as restore point   
