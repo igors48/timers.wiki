@@ -5,6 +5,8 @@ Each subsystem of the watch should be used by their API
 * Watch
 * TFT
 
-header file  
-source file  
-test mock  
+### header file  
+name is equals to API name  
+no watch or freertos specific here. we should be able to use it in the native env  
+### source file  
+### test mock  
