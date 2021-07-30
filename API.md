@@ -1,9 +1,12 @@
 Each subsystem of the watch should be used by their API
-### API list
+# API list
+### Watch APIs
 * Power
 * RTC
 * Watch
 * TFT
+### System API
+* System
 
 ### header file  
 name is equals to API name  
