@@ -4,5 +4,5 @@ Maintains the state.
 struct  
 * box   
 * onTouch  
-* state 
+* state (can be NULL)
 * render(watchState, componentState, tftApi)    
