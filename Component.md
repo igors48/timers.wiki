@@ -1,6 +1,6 @@
-The part of UI screen.  
+The part of the UI screen.  
 An array of the components represents the UI screen.
-First element of the array it is the root component, others are child components.  
+The first element of the array it is the root component, others are child components.  
 Maintains the state.   
 
 struct  
