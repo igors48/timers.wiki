@@ -5,7 +5,7 @@ Maintains the state.
 
 struct  
 * box   
-* stateMutex
+* componentMutex
 * state (can be NULL)
 * `onTouch(mutex, state)` (async) 
 * `render(watchState, componentState, tftApi)` 
