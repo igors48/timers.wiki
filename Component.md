@@ -1,7 +1,7 @@
 The part of the UI screen.  
-An array of the components represents the UI screen.
-The first element of the array it is the root component, others are child components.  
-Maintains the state.   
+An array of the components represents the UI screen.  
+Has the state.   
+The state can be changed from some FreeRTOS tasks  
 
 struct  
 * box   
