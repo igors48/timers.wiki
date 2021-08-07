@@ -11,4 +11,7 @@ in feature branch
 [ ] delete local feature branch  
 [ ] delete remote feature branch  
 
+[ ] update the documentation  
+
 [ ] close the related issue
+
