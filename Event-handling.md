@@ -1,15 +1,11 @@
 ## Touchscreen events
-type: `up`/`down`/`move`   
+type: `onTouch` - if user touched and released around the same point of the screen
 coords: global screen coords
 
-The producer put those events in the bounded queue.  
-The consumer, when the `down` event happens.   
 1. Finds target component by coordinates.  
-2. Peeks items from the queue ignoring `move` events while `up` event happens.    
-3. If up event happened inside the target component box - then calls onTouch event handler of this component.  
+2. Calls `onTouch` function of target components
 
 ## Component events
 In the beginning, only onTouch events are handled.   
-Each component has a pointer to a function that should be called in case of an onTouch event.
  
  
