@@ -1,4 +1,5 @@
-Each subsystem of the watch should be used by their API
+Each subsystem of the watch should be used by their API.   
+APIs are mapped according to how the watch library does it (for example `getTouch`, for some reason, inside the Watch API). 
 # API list
 ### Watch APIs
 * Power
