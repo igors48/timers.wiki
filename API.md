@@ -1,6 +1,6 @@
 Each subsystem of the watch should be used by their API.   
 APIs are mapped according to how the watch library does it (for example `getTouch`, for some reason, inside the Watch API). 
-All APIs can be used only after taking `watchMutex`.  
+All watch APIs can be used only after taking `watchMutex`.  
 API is just a call mapping. No logic in API, because there is no simple way to test it here.  
 # API list
 ### Watch APIs
