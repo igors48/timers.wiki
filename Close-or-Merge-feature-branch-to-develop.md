@@ -1,7 +1,8 @@
 ### if a branch will be just closed or will be merged
 [ ] review issue notes  
+[ ] review all commits notes  
 [ ] review todos  
-[ ] verify no uncommited changes
+[ ] verify no uncommited changes  
 [ ] update the documentation (checking the diff between develop and feature branches) 
 
 ### if the branch will be merged
