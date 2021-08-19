@@ -22,3 +22,4 @@ declares default factory function for the API
 ### source file  
 name is equals to API name  
 ### test mock  
+implement minimal behavior. specific behavior can be implemented inside a test.  
