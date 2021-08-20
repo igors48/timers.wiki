@@ -1,6 +1,7 @@
-Each subsystem of the watch should be used by their API.   
+# Introduction
+Each subsystem of the watch should be used only by their API.   
 APIs are mapped according to how the watch library does it (for example `getTouch`, for some reason, inside the Watch API). 
-All watch APIs can be used only after taking `watchMutex`.  
+For thread safety, all watch APIs can be used only after taking `watchMutex`.  
 API is just a call mapping. No logic in API, because there is no simple way to test it here.  
 # API list
 ### Watch APIs
@@ -8,6 +9,7 @@ API is just a call mapping. No logic in API, because there is no simple way to t
 * RTC
 * Watch
 * TFT
+* BMA
 ### System API
 * System
 
