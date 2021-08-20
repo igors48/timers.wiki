@@ -1,5 +1,5 @@
 # Welcome to the timers wiki!
 ## General
-Power usage
+Power usage  
 APIs  
 Tasks  
