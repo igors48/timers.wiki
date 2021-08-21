@@ -1,0 +1,1 @@
+The supervisor controls the sleep and wake behavior of the watch. It waits for some idle period. If the idle period passed then the watch goes to sleep until the next hour's start. See [Service timer](https://github.com/igors48/timers/wiki/Service-timer)
