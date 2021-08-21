@@ -1,1 +1,1 @@
-Two seconds before each hour start, Service Timer wakes up the watch for 5 seconds. It makes it possible to run some utility procedures. Currently, it is the daily step counter reset.
+Two seconds before each hour start, Service Timer wakes up the watch for 5 seconds. It makes it possible to run some utility procedures. Currently, it is the daily step counter reset procedure.
