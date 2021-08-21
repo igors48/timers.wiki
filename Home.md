@@ -4,3 +4,5 @@
 [APIs](https://github.com/igors48/timers/wiki/API)  
 ## System tasks
 [Supervisor](https://github.com/igors48/timers/wiki/Supervisor)
+## Development
+[Close or merge feature branch to develop](https://github.com/igors48/timers/wiki/Close-or-Merge-feature-branch-to-develop)
