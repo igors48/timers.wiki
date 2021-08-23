@@ -10,6 +10,7 @@ API is just a call mapping. No logic in API, because there is no simple way to t
 * Watch
 * TFT
 * BMA
+* Motor
 ### System API
 * System
 
