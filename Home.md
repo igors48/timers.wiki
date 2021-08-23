@@ -2,6 +2,7 @@
 ## General
 [Power usage](https://github.com/igors48/timers/wiki/Power-usage)   
 [APIs](https://github.com/igors48/timers/wiki/API)  
+Screen
 ## System tasks
 [Supervisor](https://github.com/igors48/timers/wiki/Supervisor)
 ## Development
