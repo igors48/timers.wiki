@@ -1,7 +1,7 @@
 ### if a branch will be just closed or will be merged
 [ ] review issue notes  
 [ ] review all commits notes  
-[ ] review todos  
+[ ] review todos (if branch will be just closed) 
 [ ] verify no uncommited changes  
 [ ] update the documentation (checking the diff between develop and feature branches) 
 
@@ -11,6 +11,7 @@
 [ ] merge feature branch to develop  
 [ ] sync local develop with origin  
 [ ] verify that commits appear in develop origin  
+[ ] review todos, create follow up issue(s)   
 
 ### if a branch will be just closed or will be merged
 [ ] delete the local feature branch  
