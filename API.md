@@ -1,7 +1,7 @@
 # Introduction
 Each subsystem of the watch should be used only by their API.   
 APIs are mapped according to how the watch library does it (for example `getTouch`, for some reason, inside the Watch API). 
-For thread safety, all watch APIs can be used only after taking `watchMutex`.  
+For thread safety, all watch APIs can be used only after taking `watchMutex`. One exclusion - call to `log`.    
 API is just a call mapping. No logic in API, because there is no simple way to test it here.  
 # API list
 ### Watch APIs
