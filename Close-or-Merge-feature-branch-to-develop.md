@@ -11,12 +11,12 @@
 [ ] sync local develop with origin  
 [ ] merge feature branch to develop  
 [ ] sync local develop with origin  
-[ ] verify that commits appear in develop origin  
-[ ] review todos, create follow up issue(s)   
+[ ] verify that commits appear in develop origin     
 
 ### if a branch will be just closed or will be merged
 [ ] delete the local feature branch  
 [ ] delete the remote feature branch  
 
 [ ] close the related issue
+[ ] review todos, create follow up issue(s)
 
