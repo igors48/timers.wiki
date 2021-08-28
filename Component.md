@@ -1,12 +1,16 @@
 The part of the UI screen.  
 An array of the components represents the UI screen.  
-Has the state.   
-The state can be changed from some FreeRTOS tasks  
+Maintain the state.   
+The state can be changed from some FreeRTOS tasks or from other components
 
-Component API  
-* box (x, y, w, h)  
+### Properties
+* bounding box (x, y, w, h)  
 * state 
-* `onTouch(component)` (async) - changes the component`s state
-* `render(component, watchState, tftApi)` - renders the component`s state  
+
+### Render API
 * `newState(component, watchState)` - compares the new state with previous. returns true if render needed
+* `render(component, watchState, tftApi)` - renders the component`s state  
+
+### Event API
+* `onTouch(component)` (async) - changes the component`s state
 
