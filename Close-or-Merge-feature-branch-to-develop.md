@@ -17,6 +17,6 @@
 [ ] delete the local feature branch  
 [ ] delete the remote feature branch  
 
-[ ] close the related issue
+[ ] close the related issue  
 [ ] review todos, create follow up issue(s)
 
