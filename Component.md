@@ -5,10 +5,10 @@ The state can be changed from some FreeRTOS tasks or from other components
 
 ### Palette
 All the components use predefined palette colors only:  
-`black` - just black color  
-`information` - color for information components  
-`interaction` - color for interactive components  
-`attention` - color for components which are required user attention  
+* `black` - just black color  
+* `information` - color for information components  
+* `interaction` - color for interactive components  
+* `attention` - color for components which are required user attention  
 
 ### Properties
 * bounding box (x, y, w, h)  
