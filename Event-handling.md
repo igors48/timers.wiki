@@ -1,7 +1,7 @@
 There are two kinds of events:
-1. Watch events
+1. Touch events
 2. Component events
-### Watch events
+### Touch events
 type: `onTouch` - if the user touched and released around the same point of the screen.  
 coords: global screen coordinates.  
 handling:  
