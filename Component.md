@@ -11,8 +11,12 @@ All the components use predefined palette colors only:
 * `attention` - color for components which are required user attention  
 
 ### Properties
-* bounding box (x, y, w, h)  
+* bounding box (x, y, w, h) - x, y initially it is the relative to the parent coordinates. see `mount` 
 * state 
+
+### Screen API
+* `mount(component, x, y)` - mounts component to the screen by converting its relative coordinates to the real screen coordinates
+* `contains(component, x, y)` - returns true if (x, y) is inside component bounding box
 
 ### Render API
 * `newState(component, watchState)` - compares the new state with previous. returns true if render needed
