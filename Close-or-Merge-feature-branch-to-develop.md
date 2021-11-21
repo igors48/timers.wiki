@@ -1,9 +1,10 @@
 ### if a branch will be just closed or will be merged
-[ ] verify that all the tests passed (if branch will be merged)  
+[ ] verify that all the needed tests created (if the branch will be merged)  
+[ ] verify that all the tests passed (if the branch will be merged)  
 [ ] review issue notes  
 [ ] review all commits notes  
-[ ] review todos (if branch will be just closed)   
-[ ] verify no uncommited changes  
+[ ] review todos (if the branch will be just closed)   
+[ ] verify no uncommitted changes  
 [ ] update the documentation (checking the diff between develop and feature branches) 
 
 ### if the branch will be merged
