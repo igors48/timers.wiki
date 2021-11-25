@@ -1,1 +1,1 @@
-Watch UI it is a set of Tiles. Each tile it is a set of Components.
+Watch UI it is a set of Tiles. Each tile it is a Group of Components.
