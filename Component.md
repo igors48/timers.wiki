@@ -21,7 +21,7 @@ All the components use predefined palette colors only:
 
 ### Render API
 * `newState(component, watchState)` - compares the new state with previous. returns true if render needed
-* `render(component, watchState, tftApi)` - renders the component`s state  
+* `render(component, forced, watchState, tftApi)` - renders the component`s state. the `forced` flag means that the component should perform a full redraw.  
 
 ### Touch Event API
 * `onTouch(component, x, y)` - called when user touched screen   
