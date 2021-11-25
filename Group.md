@@ -7,4 +7,4 @@ The group displays itself by rendering its children.
 
 ### Render API
 * `newState(component, watchState)` - calls `newState` for each child
-* `render(component, watchState, tftApi)` - calls `render` for each child  
+* `render(component, forced, watchState, tftApi)` - calls `render` for each child. the `forced` flag means that the component should perform a full redraw.    
