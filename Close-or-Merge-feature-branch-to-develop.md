@@ -1,5 +1,6 @@
 ### if a branch will be just closed or will be merged
 [ ] verify that all the needed tests created (if the branch will be merged)  
+[ ] verify that all the tests run (if the branch will be merged)  
 [ ] verify that all the tests passed (if the branch will be merged)  
 [ ] review issue notes  
 [ ] review all commits notes  
