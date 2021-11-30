@@ -2,8 +2,8 @@ There are two kinds of events:
 1. Touch events
 2. Component events
 ### Touch events
-There are three types of touch events - touch, move, release.  
-When the user touches the screen - the system tries to found a component that holds a touchpoint.  
+There are four types of touch events - touch, move, release, gesture.  
+When the user touches the screen - the system tries to find a component that holds a touchpoint.  
 If such a component is found - it becomes the focused component. It means that all the events, until the touch screen release, will go to this component.  
 ### Component events
 Each component can declare a handler function that can handle events from another component.  
