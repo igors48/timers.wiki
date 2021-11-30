@@ -27,4 +27,6 @@ All the components use predefined palette colors only:
 * `onTouch(component, x, y)` - called when user touched screen   
 * `onMove(component, x, y)` - called when user moving touch point 
 * `onRelease(component, x, y)` - called when user released touch screen  
+* `onGesture(component, gesture)` - called when user made a gesture    
+
 
