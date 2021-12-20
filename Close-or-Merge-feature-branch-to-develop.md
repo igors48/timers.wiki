@@ -6,7 +6,8 @@
 [ ] review all commits notes  
 [ ] review todos (if the branch will be just closed)   
 [ ] verify no uncommitted changes  
-[ ] update the documentation (checking the diff between develop and feature branches) 
+[ ] update the documentation (checking the diff between `develop` and feature branches)   
+[ ] update the used sources 
 
 ### if the branch will be merged
 [ ] switch to develop  
