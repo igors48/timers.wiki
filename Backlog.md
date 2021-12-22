@@ -1,0 +1,1 @@
+1. `void watchGoToSleep(unsigned long sleepTimeMicros)` contains 5 100ms delays (500ms total). consider optimization  
