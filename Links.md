@@ -7,3 +7,6 @@
 * https://diyprojects.io/t-watch-sleep-and-wake-up-with-bma423-accelerometer-or-esp32-button/#.YKXp9yZRXmE
 
 * https://www.freertos.org/index.html
+
+* https://www.xtronical.com/i2s-ep1/   
+* https://www.youtube.com/watch?v=ejyt-kWmys8 - dma_buf_count & dma_buf_len  
