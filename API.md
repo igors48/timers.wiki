@@ -14,7 +14,8 @@ API is just a call mapping. No logic in API, because there is no simple way to t
 * Watch
 * TFT
 * BMA
-* Motor
+* Motor  
+* I2S  
 ### System APIs
 * System  
 * Sound
