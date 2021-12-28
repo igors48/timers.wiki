@@ -12,7 +12,8 @@ API is just a call mapping. No logic in API, because there is no simple way to t
 * BMA
 * Motor
 ### System API
-* System
+* System  
+* Sound
 
 ### header file  
 name is equals to API name  
