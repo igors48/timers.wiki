@@ -1,4 +1,8 @@
 # Introduction
+There are two API layers
+1. Watch API (lower level)
+2. System API (higher level) 
+
 Each subsystem of the watch should be used only by their API.   
 APIs are mapped according to how the watch library does it (for example `getTouch`, for some reason, inside the Watch API). 
 For thread safety, all watch APIs can be used only after taking `watchMutex`. One exclusion - call to `log`.    
@@ -11,7 +15,7 @@ API is just a call mapping. No logic in API, because there is no simple way to t
 * TFT
 * BMA
 * Motor
-### System API
+### System APIs
 * System  
 * Sound
 
