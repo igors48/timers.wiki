@@ -7,7 +7,7 @@
 [ ] review todos (if the branch will be just closed)   
 [ ] verify no uncommitted changes  
 [ ] update the documentation (checking the diff between `develop` and feature branches)   
-[ ] update the used sources 
+[ ] update the used [sources](https://github.com/igors48/timers/wiki/Links) 
 
 ### if the branch will be merged
 [ ] switch to develop  
