@@ -1,14 +1,14 @@
-## Components of application
+## Components of the application
 1. State
 2. Event handlers
 3. Render
-4. Background task (optional)
+4. Background task (optional) ??? can be always run or only if the application is active ???
 ### State
 Composition of watch state and set of internal application data.
 #### Update state from event handler
-if event handler return true - render function is called
+if the event handler returns true - the render function is called
 #### Update state from background task
-background task also can call event handler
+background task also can call an event handler
 ### Event handlers
 Handler modifies the application state.  
 The handler returns true if the state is changed. ??? activate, update, deactivate, noop ??? 
