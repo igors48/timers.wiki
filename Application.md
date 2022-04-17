@@ -1,7 +1,8 @@
-## Three components
+## Components of application
 1. State
 2. Event handlers
 3. Render
+4. Background task (optional)
 ### State
 Composition of watch state and set of internal application data.
 ### Event handlers
@@ -10,8 +11,8 @@ The handler returns true if the state is changed.
 The handler returns false if the state is not changed.  
 ### Render
 Display the current application state on the display.  
-Render function returns suggested delay to the next render call.  
-Render function can return 0 - it means - call on state change.
+Called on state change. 
+Render cant change the state.  
 ## Can be
 * active
 * inactive
@@ -23,3 +24,5 @@ Controls which application is active at the moment.
 Calls render function of the active application.
 ## Watch state observer
 Updates watch state and generate onChange events.  
+## Clock application
+## Timer application
