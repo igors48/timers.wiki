@@ -5,9 +5,13 @@
 4. Background task (optional)
 ### State
 Composition of watch state and set of internal application data.
+#### Update state from event handler
+if event handler return true - render function is called
+#### Update state from background task
+background task also can call event handler
 ### Event handlers
 Handler modifies the application state.  
-The handler returns true if the state is changed.  
+The handler returns true if the state is changed. ??? activate, update, deactivate, noop ??? 
 The handler returns false if the state is not changed.  
 ### Render
 Display the current application state on the display.  
