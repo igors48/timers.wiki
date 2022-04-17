@@ -1,4 +1,7 @@
-Application has three components
+## Can be
+* active
+* inactive
+## Three components
 1. State
 2. Event handlers
 3. Render
@@ -8,5 +11,5 @@ Composition of watch state and set of internal application data
 Handler modifies the application state
 ### Render
 Display the current application state on the display
-### Application manager
+## Application manager
 Controls which application is active at the moment
