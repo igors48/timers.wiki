@@ -1,6 +1,6 @@
 ## Components
 1. State
-2. Event handlers
+2. Application event handlers
 3. Tiles can have their own state and event handlers in addition to the application state ???
 4. Background task (optional) 
 ## High-level interface
@@ -11,17 +11,20 @@
 * inactive - does nothing
 ## State
 Set of internal application data. Can be updated only by event handlers.
-## Event handlers
+## Application event handlers
 The event handler modifies the application state.  
 The event handler can return the following values
 * `activate` - application should be activated.
-* `render` - application UI should be rendered.
+* `render` - application UI should be rendered.  ??? is it correct to have it here ???
 * `deactivate` - application should be deactivated. 
 * `noop` - no action needed.
 ## Render
-Display the current application state on the display.  
+Display the current application state on the display. 
 Called on state change. 
-Render should not change the application state.  
+Render should not change the application state. 
+## Tile
+## Background task 
+FreeRTOS task for serving background activities of the application. Calls application event handler(s).   
 ## Application manager
 Controls which application is active at the moment.  
 ## Clock application
