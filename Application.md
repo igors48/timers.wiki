@@ -1,10 +1,10 @@
 ## Components
 1. State
 2. Event handlers
-3. Render
+3. Tiles can have their own state and event handlers in addition to the application state ???
 4. Background task (optional) 
 ## High-level interface
-* `activate()` - makes application active. Resumes the background task if needed. Only one application can be active.  
+* `activate()` - makes application active. Set default tile as active. Resumes the background task if needed. Only one application can be active.  
 * `deactivate()` - makes application inactive. Pauses the background task if needed.  
 ## Modes
 * active - receives touch-screen and button events. Draws its own UI.  
@@ -25,18 +25,16 @@ Render should not change the application state.
 ## Application manager
 Controls which application is active at the moment.  
 ## Clock application
-Default application. Becomes active after watch started.
+Default application. Becomes active after the watch started.
 ### State
+hours
+minutes
+seconds
 ### Event handlers
+tick - uses Watch API to get current values for hours, minutes, and seconds.
 ### Render
+Compares current values for hours, minutes, and seconds with previous ones. Renders changed.
 ### Background task 
+calls tick each 250ms
 ## Timer application
-### State
-### Event handlers
-### Render
-### Background task 
 ## Calculator application
-### State
-### Event handlers
-### Render
-### Background task 
