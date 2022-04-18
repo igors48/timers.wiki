@@ -15,7 +15,7 @@ Set of internal application data. Can be updated only by event handlers.
 The event handler modifies the application state.  
 The event handler can return the following values
 * `activate` - application should be activated.
-* `render` - application UI should be rendered.  ??? is it correct to have it here ???
+* `render` - application UI should be rendered.  _**??? is it correct to have it here ???**_
 * `deactivate` - application should be deactivated. 
 * `noop` - no action needed.
 ## Render
