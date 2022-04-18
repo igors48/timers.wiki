@@ -1,7 +1,7 @@
 ## Components
-1. State
+1. Application state
 2. Application event handlers
-3. Tiles can have their own state and event handlers in addition to the application state ???
+3. Tiles 
 4. Background task (optional) 
 ## High-level interface
 * `activate()` - makes application active. Set default tile as active. Resumes the background task if needed. Only one application can be active.  
@@ -9,13 +9,13 @@
 ## Modes
 * active - receives touch-screen and button events. Draws its own UI.  
 * inactive - does nothing
-## State
+## Application state
 Set of internal application data. Can be updated only by event handlers.
 ## Application event handlers
 The event handler modifies the application state.  
 The event handler can return the following values
 * `activate` - application should be activated.
-* `render` - application UI should be rendered.  _**??? is it correct to have it here ???**_
+* `render` - application UI should be rendered.  _**??? is it correct to have it here ???**_ _**??? how to render after UI event ???**_
 * `deactivate` - application should be deactivated. 
 * `noop` - no action needed.
 ## Render
@@ -23,6 +23,7 @@ Display the current application state on the display.
 Called on state change. 
 Render should not change the application state. 
 ## Tile
+Application state + Tile state + Tile event handlers
 ## Background task 
 FreeRTOS task for serving background activities of the application. Calls application event handler(s).   
 ## Application manager
