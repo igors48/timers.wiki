@@ -1,10 +1,13 @@
-## Components of the application
+## Components
 1. State
 2. Event handlers
 3. Render
-4. Background task (optional) ??? can be always run or only if the application is active ???
+4. Background task (optional) 
+## High-level interface
+* `activate()` - makes application active. Resumes the background task if needed. Only one application can be active.  
+* `deactivate()` - makes application inactive. Pauses the background task if needed.   
 ### State
-Composition of watch state and set of internal application data.
+Set of internal application data.
 #### Update state from event handler
 if the event handler returns true - the render function is called
 #### Update state from background task
