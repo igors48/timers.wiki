@@ -26,5 +26,17 @@ Render should not change the application state.
 Controls which application is active at the moment.  
 ## Clock application
 Default application. Becomes active after watch started.
+### State
+### Event handlers
+### Render
+### Background task 
 ## Timer application
+### State
+### Event handlers
+### Render
+### Background task 
 ## Calculator application
+### State
+### Event handlers
+### Render
+### Background task 
