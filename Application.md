@@ -1,3 +1,8 @@
+1. Watch API and System API.  
+2. Watch supervisor.  
+3. Application supervisor.  
+4. Tile supervisor.  
+5. Touchscreen listener.  
 ## Components
 1. Application state
 2. Application event handlers
@@ -18,7 +23,8 @@ The event handler can return the following values
 * `update` - need to call render.
 * `deactivate` - application should be deactivated. 
 * `noop` - no action needed.
-## Tile render
+## Tile controller
+Calls the Application manager if a change application is needed.
 * `setActiveTile` - sets tile as active and renders it in the force mode.  
 * `render` - renders changed or everything in case force mode.  
 ## Tile
