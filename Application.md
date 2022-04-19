@@ -15,7 +15,7 @@ Set of internal application data. Can be updated only by event handlers.
 The event handler modifies the application state.  
 The event handler can return the following values
 * `activate` - application should be activated.
-* `render` - application UI should be rendered.  _**??? is it correct to have it here ???**_ _**??? how to render after UI event ???**_
+* `update` - need to call render.
 * `deactivate` - application should be deactivated. 
 * `noop` - no action needed.
 ## Render
@@ -24,6 +24,13 @@ Called on state change.
 Render should not change the application state. 
 ## Tile
 Application state + Tile state + Tile event handlers
+### Tile order
+`Up` <-> `Down` - switch application.  
+`Left` <-> `Right` - switch application's tile. 
+### Event handling 
+Event handler can return following
+* `noop` - no operation needed.  
+* `update` - need to call render.
 ## Background task 
 FreeRTOS task for serving background activities of the application. Calls application event handler(s).   
 ## Application manager
