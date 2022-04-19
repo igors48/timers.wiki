@@ -10,6 +10,7 @@ Controls which tile is active at the moment.
 Calls the Application manager if a change application is needed.
 * `setActiveTile` - sets tile as active and renders it in the force mode.  
 * `render` - renders changed or everything in case force mode.
+* `findComponent` - finds component which contains specific coordinates.  
 ### Tile order
 `Up` <-> `Down` - switch application.  
 `Left` <-> `Right` - switch application's tile.    
@@ -19,7 +20,7 @@ Controls touchscreen events.
 1. Asks the tile manager to find a target component and calls its event handler. If no target component, then tile is target.
 2. Component calls event handler.
 3. Component event handler return tile event handler result.
-4. _**??? event handler result handling ???**_      
+4. If the component event handler return `render` as the result - then call Tile supervisor render.        
 # Application
 1. Application state
 2. Application event handlers
@@ -40,8 +41,9 @@ The event handler can return the following values
 * `update` - need to call render.
 * `deactivate` - application should be deactivated. 
 * `noop` - no action needed. 
-## Tile
+# Tile
 Application state + Tile state + Tile event handlers
+
 
 Event handler can return following
 * `noop` - no operation needed.  
