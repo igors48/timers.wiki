@@ -28,6 +28,10 @@ Application state + Tile state + Tile event handlers
 `Up` <-> `Down` - switch application.  
 `Left` <-> `Right` - switch application's tile. 
 ### Event handling 
+1. Tile manager finds target component and calls its event handler.
+2. Component calls tile event handler.
+3. Component event handler return tile event handler result.  
+
 Event handler can return following
 * `noop` - no operation needed.  
 * `update` - need to call render.
