@@ -1,5 +1,7 @@
-1. Watch API and System API.  
-2. Watch supervisor.  
+# Watch API and System API
+Provides access to watch functions  
+# Watch supervisor
+Controls power life cycle of the watch  
 3. Application supervisor.  
 4. Tile supervisor.  
 5. Touchscreen listener.  
