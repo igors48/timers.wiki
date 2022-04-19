@@ -18,10 +18,9 @@ The event handler can return the following values
 * `update` - need to call render.
 * `deactivate` - application should be deactivated. 
 * `noop` - no action needed.
-## Render
-Display the current application state on the display. 
-Called on state change. 
-Render should not change the application state. 
+## Tile render
+* `setActiveTile` - sets tile as active and renders it in the force mode.  
+* `render` - renders changed or everything in case force mode.  
 ## Tile
 Application state + Tile state + Tile event handlers
 ### Tile order
