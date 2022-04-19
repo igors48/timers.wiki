@@ -9,9 +9,17 @@ Manages switches between applications.
 Controls which tile is active at the moment.  
 Calls the Application manager if a change application is needed.
 * `setActiveTile` - sets tile as active and renders it in the force mode.  
-* `render` - renders changed or everything in case force mode.   
+* `render` - renders changed or everything in case force mode.
+### Tile order
+`Up` <-> `Down` - switch application.  
+`Left` <-> `Right` - switch application's tile.    
 # Touchscreen listener
-Controls touchscreen events.    
+Controls touchscreen events. 
+1. Detects touchscreen event.
+1. Asks the tile manager to find a target component and calls its event handler. If no target component, then tile is target.
+2. Component calls event handler.
+3. Component event handler return tile event handler result.
+4. _**??? event handler result handling ???**_      
 # Application
 1. Application state
 2. Application event handlers
@@ -34,18 +42,11 @@ The event handler can return the following values
 * `noop` - no action needed. 
 ## Tile
 Application state + Tile state + Tile event handlers
-### Tile order
-`Up` <-> `Down` - switch application.  
-`Left` <-> `Right` - switch application's tile. 
-### Event handling 
-1. Tile manager finds target component and calls its event handler.
-2. Component calls tile event handler.
-3. Component event handler return tile event handler result.  
 
 Event handler can return following
 * `noop` - no operation needed.  
 * `update` - need to call render.
-## Background task 
+# Background task 
 FreeRTOS task for serving background activities of the application. Calls application event handler(s).   
   
 
