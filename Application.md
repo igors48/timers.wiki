@@ -43,9 +43,11 @@ Event handler can return following
 * `noop` - no operation needed.  
 * `update` - need to call render.
 # Group
-_**??? describe ???**_
+Set of components 
 # Component
-_**??? describe ???**_
+* State - set of variables describing the state of the component.  
+* Render - function which renders component on the screen. 
+* Provider - function which provides the state.  
 # Background task 
 FreeRTOS task for serving background activities of the application. Calls dedicated application`s function(s).   
   
