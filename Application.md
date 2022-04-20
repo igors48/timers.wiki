@@ -3,6 +3,7 @@ Provides access to watch functions.
 # Watch supervisor
 Controls the power life cycle of the watch.    
 # Application supervisor
+_**Is it needed? Tile manager seems enough.**_
 Controls which application is active at the moment.
 Manages switches between applications.     
 # Tile supervisor
