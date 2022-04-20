@@ -42,6 +42,10 @@ Application state + Tile state + Tile event handlers
 Event handler can return following
 * `noop` - no operation needed.  
 * `update` - need to call render.
+# Group
+_**??? describe ???**_
+# Component
+_**??? describe ???**_
 # Background task 
 FreeRTOS task for serving background activities of the application. Calls dedicated application`s function(s).   
   
