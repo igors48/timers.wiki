@@ -2,10 +2,9 @@
 Provides access to watch functions.    
 # Watch supervisor
 Controls the power life cycle of the watch.    
-# Application supervisor
-_**Is it needed? Tile manager seems enough.**_  
+# Application supervisor  
 Controls which application is active at the moment.
-Manages switches between applications.     
+Manages switches between applications by calling `activate` or `deactivate` functions of applications.     
 # Tiler
 Controls which tile is active at the moment.  
 Calls the Application manager if a change application is needed.
@@ -21,14 +20,18 @@ Controls touchscreen events.
 1. Asks the tile manager to find a target component and calls its event handler. If no target component, then tile is target.
 2. Component calls event handler.
 3. Component event handler return tile event handler result.
-4. If the component event handler return `render` as the result - then call Tile supervisor render.        
+4. If the component event handler return `render` as the result - then call Tiler render.        
 # Application
+_**??? how the application can update itself -> by calling Tiler? ???**_
 1. Application state
 2. Tiles 
 3. Background task (optional) 
 ### High-level interface
 * `activate()` - makes application active. Set default tile as active. Resumes the background task if needed. Only one application can be active.  
-* `deactivate()` - makes application inactive. Pauses the background task if needed.  
+* `deactivate()` - makes application inactive. Pauses the background task if needed. 
+* `getStartTile()` - returns starting tile of the application.  
+* `getNextTile()` - returns next(right) tile of the application.   
+* `getPrevTile()` - returns previous(left) tile of the application.   
 ### Modes
 * active - receives touch-screen and button events. Draws its own UI.  
 * inactive - does nothing
