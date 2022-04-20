@@ -23,9 +23,8 @@ Controls touchscreen events.
 4. If the component event handler return `render` as the result - then call Tile supervisor render.        
 # Application
 1. Application state
-2. Application event handlers
-3. Tiles 
-4. Background task (optional) 
+2. Tiles 
+3. Background task (optional) 
 ### High-level interface
 * `activate()` - makes application active. Set default tile as active. Resumes the background task if needed. Only one application can be active.  
 * `deactivate()` - makes application inactive. Pauses the background task if needed.  
@@ -34,21 +33,12 @@ Controls touchscreen events.
 * inactive - does nothing
 ### Application state
 Set of internal application data. Can be updated only by event handlers.
-### Application event handlers
-The event handler modifies the application state.  
-The event handler can return the following values
-* `activate` - application should be activated.
-* `update` - need to call render.
-* `deactivate` - application should be deactivated. 
-* `noop` - no action needed. 
 # Tile
 Application state + Tile state + Tile event handlers
-
-
 Event handler can return following
 * `noop` - no operation needed.  
 * `update` - need to call render.
 # Background task 
-FreeRTOS task for serving background activities of the application. Calls application event handler(s).   
+FreeRTOS task for serving background activities of the application. Calls dedicated application`s function(s).   
   
 
