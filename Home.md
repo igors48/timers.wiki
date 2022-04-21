@@ -7,7 +7,8 @@
 [Supervisor](https://github.com/igors48/timers/wiki/Supervisor)
 # Development
 ### Branches
-[Close or merge feature branch to develop](https://github.com/igors48/timers/wiki/Close-or-Merge-feature-branch-to-develop) 
+[Starting new branch](https://github.com/igors48/timers/wiki/Starting-new-branch)  
+[Close or merge feature branch to develop](https://github.com/igors48/timers/wiki/Close-or-Merge-feature-branch-to-develop)  
 ### Other 
 [Backlog](https://github.com/igors48/timers/wiki/Backlog)  
 [Application](https://github.com/igors48/timers/wiki/Application)
