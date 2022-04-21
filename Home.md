@@ -13,6 +13,8 @@
 [GitHub PAT](https://github.com/igors48/timers/wiki/GitHub-PAT)   
 ### Deploy
 [Upload binary to watch](https://github.com/igors48/timers/wiki/Upload-binary-to-watch)  
+### C Lang
+[Types](https://github.com/igors48/timers/wiki/Types)  
 ### Other 
 [Backlog](https://github.com/igors48/timers/wiki/Backlog)  
 [Application](https://github.com/igors48/timers/wiki/Application)
