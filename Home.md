@@ -6,9 +6,11 @@
 # System tasks
 [Supervisor](https://github.com/igors48/timers/wiki/Supervisor)
 # Development
-### Branches
+### Git/Commiting/Branching
 [Starting new branch](https://github.com/igors48/timers/wiki/Starting-new-branch)  
 [Close or merge feature branch to develop](https://github.com/igors48/timers/wiki/Close-or-Merge-feature-branch-to-develop)  
+[Commit types](https://github.com/igors48/timers/wiki/Commit-types)  
+[GitHub PAT](https://github.com/igors48/timers/wiki/GitHub-PAT)   
 ### Deploy
 [Upload binary to watch](https://github.com/igors48/timers/wiki/Upload-binary-to-watch)  
 ### Other 
