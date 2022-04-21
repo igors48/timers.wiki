@@ -15,7 +15,10 @@
 [Upload binary to watch](https://github.com/igors48/timers/wiki/Upload-binary-to-watch)  
 ### C Lang
 [Types](https://github.com/igors48/timers/wiki/Types)  
+### Platform IO
+[How to start](https://github.com/igors48/timers/wiki/Start-with-PlatformIO)  
 ### Other 
+[Links](https://github.com/igors48/timers/wiki/Links)  
 [Backlog](https://github.com/igors48/timers/wiki/Backlog)  
 [Application](https://github.com/igors48/timers/wiki/Application)
 
