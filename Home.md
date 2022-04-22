@@ -16,6 +16,7 @@
 [Upload binary to watch](https://github.com/igors48/timers/wiki/Upload-binary-to-watch)  
 ### C Lang
 [Types](https://github.com/igors48/timers/wiki/Types)  
+[Linter](https://github.com/igors48/timers/wiki/CLang-Tidy)  
 ### Platform IO
 [How to start](https://github.com/igors48/timers/wiki/Start-with-PlatformIO)  
 ### Other 
