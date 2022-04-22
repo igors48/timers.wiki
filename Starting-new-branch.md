@@ -1,4 +1,6 @@
-1. Remove `timers` directory
-2. `git clone https://github.com/igors48/timers.git`  
-3. Create a new branch  
-4. Rebuild project using checkmark in VS Code status bar
+1. Verify no uncommitted changes  
+2. Close VS Code  
+3. Remove `timers` directory
+4. `git clone https://github.com/igors48/timers.git`  
+5. Create a new branch  
+6. Rebuild project using checkmark in VS Code status bar
