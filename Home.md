@@ -22,5 +22,5 @@
 ### Other 
 [Links](https://github.com/igors48/timers/wiki/Links)  
 [Backlog](https://github.com/igors48/timers/wiki/Backlog)  
-[Application](https://github.com/igors48/timers/wiki/Application)
+[Application](https://github.com/igors48/timers/wiki/Application)  
 [Application management](https://github.com/igors48/timers/wiki/Application-management)  
