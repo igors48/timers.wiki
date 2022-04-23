@@ -13,10 +13,13 @@ The `ApplicationManager` sends the `application` to the `Tiler`.
 The `Tiler` asks the `application` about the active `tile`.  
 The `Tiler` renders the `tile`.  
 # Application deactivation  
+The `ApplicationManager` calls `deactivate` function of `application`.  
+The `ApplicationManager` activates the first `application` from the `applications`.   
 # Touchscreen events handling
 The `TouchscreenListener` detects an `event`.  
 The `TouchscreenListener` sends the `event` to the `Tiler`.  
 The `Tiler` finds a `component` inside the current `tile` that can handle the `event`.  
 The `Tiler` calls an event handler of the `component`.  
 The `Tiler` render the current `tile`.    
+# Switch applications
 # Switch application's tile
