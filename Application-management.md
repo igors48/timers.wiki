@@ -8,9 +8,15 @@ The `main` function creates
 The `main` function activates the first application from `applications`.  
 # Application activation
 The `ApplicationManager` finds needed `application` in the `applications`.  
-The `ApplicationManager calls `activate` function of the `application`.  
+The `ApplicationManager` calls `activate` function of the `application`.  
 The `ApplicationManager` sends the `application` to the `Tiler`.  
-The `Tiler` asks the `application` about the active tile and renders it.   
-# Application deactivation
+The `Tiler` asks the `application` about the active `tile`.  
+The `Tiler` renders the `tile`.  
+# Application deactivation  
 # Touchscreen events handling
+The `TouchscreenListener` detects an `event`.  
+The `TouchscreenListener` sends the `event` to the `Tiler`.  
+The `Tiler` finds a `component` inside the current `tile` that can handle the `event`.  
+The `Tiler` calls an event handler of the `component`.  
+The `Tiler` render the current `tile`.    
 # Switch application's tile
