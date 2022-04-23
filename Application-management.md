@@ -22,4 +22,6 @@ The `Tiler` finds a `component` inside the current `tile` that can handle the `e
 The `Tiler` calls an event handler of the `component`.  
 The `Tiler` render the current `tile`.    
 # Switch applications
+The `TouchscreenListener` detects a vertical swipe.
 # Switch application's tile
+The `TouchscreenListener` detects a horizontal swipe.
