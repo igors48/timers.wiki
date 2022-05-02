@@ -4,7 +4,7 @@ Code split into two parts
 2. `Apps` package - user-defined applications  
 
 `Core` package contains implementations of
-1. Low-level watch functions
+1. [Low-level watch functions](https://github.com/igors48/timers/wiki/Low-level-watch-functions)
 2. Applications management
 3. Screen components
   
