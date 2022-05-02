@@ -23,9 +23,12 @@ The `Tiler` render the current `tile`.
 # Switch applications
 The `TouchscreenListener` detects a vertical `swipe`.  
 The `TouchscreenListener` sends `swipe` to the `Tiler`.   
-The `Tiler` asks the `ApplicationManager` to activate the next or previous `application`.   
+The `Tiler` asks the current `tile` to handle the `swipe`.    
+The `tile` according to its own logic can initiate an application switch.    
+The `Tiler` renders the `tile`. 
 # Switch application's tile
 The `TouchscreenListener` detects a horizontal `swipe`.  
 The `TouchscreenListener` sends `swipe` to the `Tiler`.   
-The `Tiler` asks the `application` about the next or previous `tile`.    
+The `Tiler` asks the current `tile` to handle the `swipe`.    
+The `tile` according to its own logic can initiate a tile switch.     
 The `Tiler` renders the `tile`.  
