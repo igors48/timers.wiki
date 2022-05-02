@@ -16,6 +16,7 @@ Code split into two parts
 [Supervisor](https://github.com/igors48/timers/wiki/Supervisor)
 # Development
 ### Git/Commiting/Branching
+[Backlog](https://github.com/igors48/timers/wiki/Backlog)  
 [Starting new branch](https://github.com/igors48/timers/wiki/Starting-new-branch)  
 [Close or merge feature branch to develop](https://github.com/igors48/timers/wiki/Close-or-Merge-feature-branch-to-develop)  
 [Commit types](https://github.com/igors48/timers/wiki/Commit-types)  
@@ -29,6 +30,5 @@ Code split into two parts
 [How to start](https://github.com/igors48/timers/wiki/Start-with-PlatformIO)  
 ### Other 
 [Links](https://github.com/igors48/timers/wiki/Links)  
-[Backlog](https://github.com/igors48/timers/wiki/Backlog)  
 [Application](https://github.com/igors48/timers/wiki/Application)  
 [Application management](https://github.com/igors48/timers/wiki/Application-management)  
