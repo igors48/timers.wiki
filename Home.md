@@ -1,7 +1,12 @@
 # General
 Code split into two parts  
 1. `Core` package - core functions of the watch  
-2. `Apps` package - user applications  
+2. `Apps` package - user-defined applications  
+
+`Core` package contains implementations of
+1. Low-level watch functions support
+2. Applications management
+3. Screen components
   
 [Power usage](https://github.com/igors48/timers/wiki/Power-usage)   
 [APIs](https://github.com/igors48/timers/wiki/API)  
