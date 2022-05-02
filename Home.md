@@ -1,5 +1,8 @@
 # General
-[Code split](https://github.com/igors48/timers/wiki/Code-split)  
+Code split into two parts  
+1. `Core` package - core functions of the watch  
+2. `Apps` package - user applications  
+  
 [Power usage](https://github.com/igors48/timers/wiki/Power-usage)   
 [APIs](https://github.com/igors48/timers/wiki/API)  
 [Screen](https://github.com/igors48/timers/wiki/Screen)  
