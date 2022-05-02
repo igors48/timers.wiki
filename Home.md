@@ -5,7 +5,7 @@ Code split into two parts
 
 `Core` package contains implementations of
 1. [Low-level watch functions](https://github.com/igors48/timers/wiki/Low-level-watch-functions)
-2. Applications management
+2. [Applications management](https://github.com/igors48/timers/wiki/Applications-management)
 3. Screen components
   
 [Power usage](https://github.com/igors48/timers/wiki/Power-usage)   
