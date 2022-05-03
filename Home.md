@@ -7,13 +7,6 @@ Code split into two parts
 1. [Low-level watch functions](https://github.com/igors48/timers/wiki/Low-level-watch-functions)
 2. [Applications management](https://github.com/igors48/timers/wiki/Applications-management)
 3. [Screen components](https://github.com/igors48/timers/wiki/Screen-components)
-  
-[Power usage](https://github.com/igors48/timers/wiki/Power-usage)   
-[APIs](https://github.com/igors48/timers/wiki/API)  
-[Screen](https://github.com/igors48/timers/wiki/Screen)  
-[Event handling](https://github.com/igors48/timers/wiki/Event-handling)
-# System tasks
-[Supervisor](https://github.com/igors48/timers/wiki/Supervisor)
 # Development
 ### Git/Commiting/Branching
 [Backlog](https://github.com/igors48/timers/wiki/Backlog)  
