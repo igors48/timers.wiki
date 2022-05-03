@@ -3,3 +3,4 @@
 [Event handling](https://github.com/igors48/timers/wiki/Event-handling)  
 [Supervisor](https://github.com/igors48/timers/wiki/Supervisor)  
 [Service timer](https://github.com/igors48/timers/wiki/Service-timer)  
+[Sound API](https://github.com/igors48/timers/wiki/Sound-API)  
