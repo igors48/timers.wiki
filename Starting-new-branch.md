@@ -3,6 +3,6 @@
 3. Remove `timers` directory
 4. `git clone https://github.com/igors48/timers.git`  
 5. Create a new branch  
-6. Rebuild project using checkmark in VS Code status bar
-7. Update VS Code, PlatformIO, etc
+6. Update VS Code, PlatformIO, etc
+7. Rebuild project using checkmark in VS Code status bar
 8. Publish the new branch
