@@ -1,8 +1,7 @@
 The part of the UI screen.  
 An array of the components represents the UI screen.  
-Maintain the state.   
-The state can be changed from some FreeRTOS tasks or from other components.  
-There are two standard components: [Text](https://github.com/igors48/timers/wiki/Text-component) and Button.  
+Maintains its state.  
+Renders its state on the screen   
 
 ### Palette
 All the components use predefined palette colors only:  
