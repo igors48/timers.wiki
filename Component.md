@@ -20,13 +20,13 @@ All the components use predefined palette colors only:
 * `contains(component, x, y)` - returns true if (x, y) is inside component bounding box
 
 ### Render API
-* `newState(component, watchState)` - compares the new state with previous. returns true if render needed
-* `render(component, forced, watchState, tftApi)` - renders the component's state. the `forced` flag means that the component should perform a full redraw.  
+* `newState(component)` - compares the new state with previous. returns true if render needed
+* `render(component, forced, tftApi)` - renders the component's state. the `forced` flag means that the component should perform a full redraw.  
 
 ### Touch Event API
-* `onTouch(component, x, y)` - called when user touched screen   
-* `onMove(component, x, y)` - called when user moving touch point 
-* `onRelease(component, x, y)` - called when user released touch screen  
+* `onTouch(component, x, y, tickCount)` - called when user touched screen   
+* `onMove(component, x, y, tickCount)` - called when user moving touch point 
+* `onRelease(component, x, y, tickCount)` - called when user released touch screen  
 * `onGesture(component, gesture)` - called when user made a gesture    
 
 
