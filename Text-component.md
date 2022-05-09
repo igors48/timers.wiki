@@ -8,7 +8,7 @@ Displays text content on the screen
 * `provide` - function provider of the content and other state properties
 ### Function provider
 A function with such declaration  
-`typedef void (*Provide)(TextState *state, WatchState *watchState);`  
+`typedef void (*Provide)(TextState *state);`  
 This function is called each time when screen renders see `render` and `newState`. The responsibility of this function is to update the component `state`.
  
 
