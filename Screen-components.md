@@ -1,7 +1,8 @@
 [Component](https://github.com/igors48/timers/wiki/Component)  
-[Tile](https://github.com/igors48/timers/wiki/Tile)  
-[Text component](https://github.com/igors48/timers/wiki/Text-component)  
 [Group](https://github.com/igors48/timers/wiki/Group)  
-
+[Tile](https://github.com/igors48/timers/wiki/Tile)  
+  
+[Text](https://github.com/igors48/timers/wiki/Text-component)  
+[Button](https://github.com/igors48/timers/wiki/Button-component)  
 
 [State rendering](https://github.com/igors48/timers/wiki/State-rendering)  
