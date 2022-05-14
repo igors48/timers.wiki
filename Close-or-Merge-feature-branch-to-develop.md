@@ -10,6 +10,7 @@
 [ ] update the used [sources](https://github.com/igors48/timers/wiki/Links) 
 
 ### if the branch will be merged
+[ ] clean up `#includes`  
 [ ] switch to develop  
 [ ] sync local develop with origin  
 [ ] merge feature branch to develop  
