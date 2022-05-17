@@ -1,1 +1,1 @@
-Component factory
+Each component should be created only by using the component factory.  
