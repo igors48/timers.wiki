@@ -1,3 +1,5 @@
+[Component factory](https://github.com/igors48/timers/wiki/Component-factory)  
+
 [Component](https://github.com/igors48/timers/wiki/Component)  
 [Group](https://github.com/igors48/timers/wiki/Group)  
 [Tile](https://github.com/igors48/timers/wiki/Tile)  
