@@ -22,7 +22,7 @@
 [ ] delete the remote feature branch  
 
 [ ] review todos, create follow up issue(s)  
-[ ] review the last comment, create follow up issue(s)      
+[ ] review the last comment, create follow up issue(s), add links to the issues        
 [ ] close the related branch issue  
 
 
