@@ -1,11 +1,11 @@
 ### if a branch will be just closed or will be merged
-[ ] verify that all the needed tests created (if the branch will be merged)  
+[ ] verify no uncommitted changes 
+[ ] verify that all the needed tests are created (if the branch will be merged)  
 [ ] verify that all the tests run by `RUN_TEST` (if the branch will be merged)  
 [ ] verify that all the tests passed (if the branch will be merged)  
-[ ] review issue notes  
-[ ] review all commits notes  
-[ ] review todos (if the branch will be just closed)   
-[ ] verify no uncommitted changes  
+[ ] review issue notes, add them as the last comment    
+[ ] review all commits notes, add them as the last comment    
+[ ] review todos (if the branch will be just closed), add them as the last comment     
 [ ] update the documentation (checking the diff between `develop` and feature branches)   
 [ ] update the used [sources](https://github.com/igors48/timers/wiki/Links) 
 
@@ -21,8 +21,8 @@
 [ ] delete the local feature branch  
 [ ] delete the remote feature branch  
 
-[ ] review todos, create follow up issue(s)   
-[ ] add them as a last comment on the branch issue  
+[ ] review todos, create follow up issue(s)  
+[ ] review the last comment, create follow up issue(s)      
 [ ] close the related branch issue  
 
 
