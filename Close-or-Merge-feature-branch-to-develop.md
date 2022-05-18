@@ -1,5 +1,5 @@
 ### if a branch will be just closed or will be merged
-[ ] verify no uncommitted changes 
+[ ] verify no uncommitted changes   
 [ ] verify that all the needed tests are created (if the branch will be merged)  
 [ ] verify that all the tests run by `RUN_TEST` (if the branch will be merged)  
 [ ] verify that all the tests passed (if the branch will be merged)  
@@ -10,7 +10,8 @@
 [ ] update the used [sources](https://github.com/igors48/timers/wiki/Links) 
 
 ### if the branch will be merged
-[ ] clean up `#includes`  
+[ ] clean up `#includes`   
+[ ] verify no uncommitted changes    
 [ ] switch to develop  
 [ ] sync local develop with origin  
 [ ] merge feature branch to develop  
