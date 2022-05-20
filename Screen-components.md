@@ -6,5 +6,6 @@
   
 [Text](https://github.com/igors48/timers/wiki/Text-component)  
 [Button](https://github.com/igors48/timers/wiki/Button-component)  
+[Stepper](https://github.com/igors48/timers/wiki/Stepper)  
 
 [State rendering](https://github.com/igors48/timers/wiki/State-rendering)  
