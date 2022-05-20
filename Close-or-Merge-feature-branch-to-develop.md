@@ -15,7 +15,7 @@
 [ ] switch to develop  
 [ ] sync local develop with origin  
 [ ] merge feature branch to develop  
-[ ] build project  
+[ ] build project for watch env  
 [ ] run tests  
 [ ] sync local develop with origin  
 [ ] verify that commits appear in develop origin     
