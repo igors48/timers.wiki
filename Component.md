@@ -19,7 +19,8 @@ All the components use predefined palette colors only:
 * `contains(component, x, y)` - returns true if (x, y) is inside component bounding box
 
 ### Render API
-* `newState(component)` - compares the new state with previous. returns true if render needed
+* `isStateModified(component)` - compares the new state with previous. returns true if render needed  
+* `updateState(component)` - copies new state data to previous state data    
 * `render(component, forced, tftApi)` - renders the component's state. the `forced` flag means that the component should perform a full redraw.  
 
 ### Touch Event API
