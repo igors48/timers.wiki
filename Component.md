@@ -23,10 +23,11 @@ All the components use predefined palette colors only:
 * `updateState(component)` - copies new state data to previous state data    
 * `render(component, forced, tftApi)` - renders the component's state. the `forced` flag means that the component should perform a full redraw.  
 
-### Touch Event API
+### Event API
 * `onTouch(component, x, y, tickCount)` - called when user touched screen   
 * `onMove(component, x, y, tickCount)` - called when user moving touch point 
 * `onRelease(component, x, y, tickCount)` - called when user released touch screen  
-* `onGesture(component, gesture)` - called when user made a gesture    
+* `onGesture(component, gesture)` - called when user made a gesture (handled by active tile,by default never reaches to component)      
+* `onButton(component)` - called when user press power button (handled by active tile,by default never reaches to component)   
 
 
