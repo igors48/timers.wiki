@@ -8,3 +8,4 @@
 - [ ] Fix possible issues after the upgrade and push it to `develop`
 - [ ] Create a new branch 
 - [ ] Publish the new branch
+- [ ] Verify the new branch - https://github.com/igors48/timers/branches
