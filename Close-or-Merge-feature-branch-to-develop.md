@@ -22,7 +22,7 @@
 
 ### if a branch will be just closed or will be merged
 - [ ] delete the local feature branch  
-- [ ] delete the remote feature branch  
+- [ ] delete the remote feature branch [here](https://github.com/igors48/timers/branches) 
 - [ ] review todos, create follow up issue(s)  
 - [ ] review the last comment, create follow up issue(s), add links to the issues        
 - [ ] close the related branch issue  
