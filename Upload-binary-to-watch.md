@@ -7,3 +7,7 @@
 `sudo chmod a+rw /dev/ttyUSB5`
 
 3. press right arrow in status line to upload binary to watch
+
+After installing Ubuntu 22 system cant find `/dev/ttyUSB5`. Solution
+1. sudo apt-get remove brltty
+2. restart
