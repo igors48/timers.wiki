@@ -15,3 +15,8 @@ In the case of `NW_DONT_CARE,` the watch goes to sleep until the next hour's sta
 In the case of the value returned, the supervisor takes the minimum between the value and period to the next hour's start.
 
 See also [Service timer](https://github.com/igors48/timers/wiki/Service-timer).
+
+## Supervisor API
+* `getNextWakeUpPeriod` - return time period to next wake up 
+* `getTimeToSleep` - returns time to turning sleep mode 
+* `getWakeUpReason` - returns the reason of last wake up
