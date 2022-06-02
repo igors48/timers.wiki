@@ -6,7 +6,8 @@
 - [ ] review issue notes, add them as the last comment    
 - [ ] review all commits notes, add them as the last comment    
 - [ ] review todos (if the branch will be just closed), add them as the last comment     
-- [ ] update the documentation (checking the diff between `develop` and feature branches)   
+- [ ] update the documentation (checking the diff between `develop` and feature branches)
+- [ ] create missing or update existing doxygen   
 - [ ] update the used [sources](https://github.com/igors48/timers/wiki/Links) 
 
 ### if the branch will be merged
