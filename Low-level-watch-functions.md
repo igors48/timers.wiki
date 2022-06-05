@@ -4,3 +4,4 @@
 [Supervisor](https://github.com/igors48/timers/wiki/Supervisor)  
 [Service timer](https://github.com/igors48/timers/wiki/Service-timer)  
 [Sound API](https://github.com/igors48/timers/wiki/Sound-API)  
+[Timer](https://github.com/igors48/timers/wiki/Timer)  
