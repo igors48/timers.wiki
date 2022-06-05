@@ -7,7 +7,7 @@ https://embeddedinventor.com/guide-to-configure-doxygen-to-document-c-source-cod
 ```
 /**
  * @file 
- * @author Igor Usenko
+ * @author Igor Usenko (github: igors48)
  * @brief brief
 */
 ```
