@@ -6,17 +6,15 @@ https://embeddedinventor.com/guide-to-configure-doxygen-to-document-c-source-cod
 /**
  * @file 
  * @author Igor Usenko
- * @brief implementation for the default system API
+ * @brief brief
 */
 ```
 ## function documentation
 ```
 /**
- * @brief handles tick
+ * @brief brief
  * 
- * decreaces duration according to received tick count, 
- * stores received tick count as a last tick. 
- * if the rest of the duration is lesser than 0 then sets duration to zero.
+ * description
  * 
  * @param param description
 */
