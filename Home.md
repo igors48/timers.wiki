@@ -19,6 +19,7 @@ Code split into two parts
 ### C Lang
 [Types](https://github.com/igors48/timers/wiki/Types)  
 [Linter](https://github.com/igors48/timers/wiki/CLang-Tidy)  
+[Doxygen](https://github.com/igors48/timers/wiki/Doxygen)
 ### Platform IO
 [How to start](https://github.com/igors48/timers/wiki/Start-with-PlatformIO)  
 ### Other 
