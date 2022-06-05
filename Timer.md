@@ -1,1 +1,1 @@
-g
+Just a countdown timer. It makes several beeps after time passed. 
