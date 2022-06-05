@@ -1,3 +1,6 @@
+## references
+http://fnch.users.sourceforge.net/doxygen_c.html  
+https://embeddedinventor.com/guide-to-configure-doxygen-to-document-c-source-code-for-beginners/  
 ## file header  
 ```
 /**
