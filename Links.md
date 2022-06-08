@@ -11,4 +11,8 @@
 * https://www.xtronical.com/i2s-ep1/   
 * https://www.youtube.com/watch?v=ejyt-kWmys8 - dma_buf_count & dma_buf_len  
 
-* http://www.rinkydinkelectronics.com/calc_rgb565.php RGB -> RGB 565
+#### RGB -> RGB 565
+* http://www.rinkydinkelectronics.com/calc_rgb565.php 
+
+#### disable arduino setup/loop  
+* https://www.digikey.com/en/maker/projects/introduction-to-rtos-solution-to-part-3-task-scheduling/8fbb9e0b0eed4279a2dd698f02ce125f
