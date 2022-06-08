@@ -15,6 +15,7 @@ Code split into two parts
 [Commit types](https://github.com/igors48/timers/wiki/Commit-types)  
 [GitHub PAT](https://github.com/igors48/timers/wiki/GitHub-PAT)   
 ### Deploy
+[Open USB port](https://github.com/igors48/timers/wiki/Open-USB-port)  
 [Upload binary to watch](https://github.com/igors48/timers/wiki/Upload-binary-to-watch)  
 ### C Lang
 [Types](https://github.com/igors48/timers/wiki/Types)  
