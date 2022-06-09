@@ -23,6 +23,7 @@ Code split into two parts
 [Doxygen](https://github.com/igors48/timers/wiki/Doxygen)
 ### Platform IO
 [How to start](https://github.com/igors48/timers/wiki/Start-with-PlatformIO)  
+[Install CLI](https://github.com/igors48/timers/wiki/Install-isolated-PlatformIO-CLI)  
 ### Other 
 [Links](https://github.com/igors48/timers/wiki/Links)  
 [Application](https://github.com/igors48/timers/wiki/Application)  
