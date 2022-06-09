@@ -1,5 +1,11 @@
 https://docs.platformio.org/en/latest//core/installation/methods/installer-script.html
 
+To install or upgrade PlatformIO Core paste that at a Terminal prompt:
+```
+python3 -c "$(curl -fsSL https://raw.githubusercontent.com/platformio/platformio/master/scripts/get-platformio.py)"
+```
+
+
 PlatformIO Core has been successfully installed into an isolated environment `/home/igor/.platformio/penv`!
 
 The full path to `platformio.exe` is `/home/igor/.platformio/penv/bin/platformio`
