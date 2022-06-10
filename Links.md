@@ -16,3 +16,6 @@
 
 #### disable arduino setup/loop  
 * https://www.digikey.com/en/maker/projects/introduction-to-rtos-solution-to-part-3-task-scheduling/8fbb9e0b0eed4279a2dd698f02ce125f
+
+#### change pwm motor channel
+* https://github.com/Xinyuan-LilyGO/TTGO_TWatch_Library/pull/146
