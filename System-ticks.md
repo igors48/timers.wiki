@@ -1,0 +1,2 @@
+FreeRTOS ticks value limited to maximum for `unsigned int` type. In milliseconds it is equals to 49 days approximately. 
+Timers maintains its own tick counter based on the FreeRTOS one. That counter has `unsigned long` type.
